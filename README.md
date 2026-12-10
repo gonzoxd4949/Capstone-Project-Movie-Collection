@@ -60,16 +60,16 @@ Run these in the VS Code terminal, inside this folder.
 | `python try_sql.py scratch.sql` | Runs the SQL in a file and prints the result as a table |
 
 ## Requirements checklist
-'python check.py' tests most of these for you.
+`python check.py` tests most of these for you.
 
 - [x] A topic of your own, with `settings.py` filled in
 - [x] At least 3 tables in third normal form, each with a primary key
 - [x] At least 2 foreign keys linking the tables
 - [x] At least 10 rows in every table
 - [x] All seven query files written, and every page working
-- [x] Search uses the :term placeholder (never text pasted into the SQL)
-- [x] An ER diagram saved as erd.png and shown in this README
-- [x] The Generative AI review of your ER diagram saved as erd-ai-review.pdf, next to erd.png
+- [x] Search uses the `:term` placeholder (never text pasted into the SQL)
+- [x] An ER diagram saved as `erd.png` and shown in this README
+- [x] The Generative AI review of your ER diagram saved as `erd-ai-review.pdf`, next to `erd.png`
 - [x] CIS 4720: at least one view and one trigger
 - [x] Every SQL statement has a short comment above it, in your own words
 - [x] The top of this README filled in
