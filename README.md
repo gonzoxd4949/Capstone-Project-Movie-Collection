@@ -60,7 +60,7 @@ Run these in the VS Code terminal, inside this folder.
 | `python try_sql.py scratch.sql` | Runs the SQL in a file and prints the result as a table |
 
 ## Requirements checklist
-python check.py tests most of these for you.
+'python check.py' tests most of these for you.
 
 - [x] A topic of your own, with `settings.py` filled in
 - [x] At least 3 tables in third normal form, each with a primary key
