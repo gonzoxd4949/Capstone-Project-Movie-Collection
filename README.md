@@ -34,20 +34,21 @@ This is a small Flask web app where **you write the database and the SQL**. The 
 
 Underneath them all are `schema.sql` (your tables) and `seed.sql` (your sample rows). The app builds a fresh SQLite database from those two files every time it starts.
 
-It comes with a finished example, **Valley Library**, in `projects/library_example`. Your project is in `projects/my_project`.
+It comes with a finished example, **Valley Library**, in `projects/library_example`. You will build the same set of pages for a topic you choose, in `projects/my_project`.
 
 ## The guide
 
 Work through these in order. Each one is a numbered list of steps.
 
-Before you start: install the tools and make your accounts
-Get your copy: copy this starter to your GitHub and open it in VS Code
-Run the example: start the app and see how the pages and SQL files fit together
-Write your SQL: plan your topic, then fill in each file
-Save to GitHub: commit and push your work
-Deploy to Render: put your site on the internet for free
-Add it to your Capstone page: showcase it on the class site
-Troubleshooting: fixes for the problems students hit most
+1. [Before you start](docs/01-before-you-start.md): install the tools and make your accounts
+2. [Get your copy](docs/02-get-your-copy.md): copy this starter to your GitHub and open it in VS Code
+3. [Run the example](docs/03-run-the-example.md): start the app and see how the pages and SQL files fit together
+4. [Write your SQL](docs/04-write-your-sql.md): plan your topic, then fill in each file
+5. [Save to GitHub](docs/05-save-to-github.md): commit and push your work
+6. [Deploy to Render](docs/06-deploy-to-render.md): put your site on the internet for free
+7. [Add it to your Capstone page](docs/07-add-to-capstone-page.md): showcase it on the class site
+8. [Troubleshooting](docs/08-troubleshooting.md): fixes for the problems students hit most
+
 
 ## Commands you will use
 
