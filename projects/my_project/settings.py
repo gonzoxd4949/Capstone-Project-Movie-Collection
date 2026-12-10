@@ -5,7 +5,7 @@ ICON = "film"
 
 YOUR_NAME = "Diego Gonzalez"
 COURSE = "CIS 4720"
-GITHUB_URL = "https://github.com/gonzoxd4949/movie-collection" 
+GITHUB_URL = "https://github.com/gonzoxd4949/Capstone-Project-Movie-Collection" 
 ITEM = "movie"
 ITEMS = "movies"
 
