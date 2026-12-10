@@ -1,6 +1,6 @@
 # Movie Collection
 
-**Live site:** Add your Render URL after deployment.  
+**Live site:** https://capstone-project-movie-collection.onrender.com/  
 **Built by:** Diego Gonzalez, CIS 4720
 
 Movie Collection is a small movie catalog for keeping track of movie titles, directors, genres, release sdates, runtimes, and watch history.
@@ -38,7 +38,16 @@ It comes with a finished example, **Valley Library**, in `projects/library_examp
 
 ## The guide
 
-Work through the instructor's guides in order: `docs/01-before-you-start.md` through `docs/08-troubleshooting.md`.
+Work through these in order. Each one is a numbered list of steps.
+
+Before you start: install the tools and make your accounts
+Get your copy: copy this starter to your GitHub and open it in VS Code
+Run the example: start the app and see how the pages and SQL files fit together
+Write your SQL: plan your topic, then fill in each file
+Save to GitHub: commit and push your work
+Deploy to Render: put your site on the internet for free
+Add it to your Capstone page: showcase it on the class site
+Troubleshooting: fixes for the problems students hit most
 
 ## Commands you will use
 
@@ -51,16 +60,17 @@ Run these in the VS Code terminal, inside this folder.
 | `python try_sql.py scratch.sql` | Runs the SQL in a file and prints the result as a table |
 
 ## Requirements checklist
+python check.py tests most of these for you.
 
-- [x] A topic of your own, with `settings.py` filled in (replace Student/course details)
-- [x] At least 3 tables, each with a primary key
+- [x] A topic of your own, with `settings.py` filled in
+- [x] At least 3 tables in third normal form, each with a primary key
 - [x] At least 2 foreign keys linking the tables
 - [x] At least 10 rows in every table
-- [x] All query files written
-- [x] Search uses the `:term` placeholder
-- [x] An ER diagram saved as `erd.png`
-- [x] Generative AI review saved as `erd-ai-review.pdf`
+- [x] All seven query files written, and every page working
+- [x] Search uses the :term placeholder (never text pasted into the SQL)
+- [x] An ER diagram saved as erd.png and shown in this README
+- [x] The Generative AI review of your ER diagram saved as erd-ai-review.pdf, next to erd.png
 - [x] CIS 4720: at least one view and one trigger
-- [x] SQL statements have short comments above them
-- [ ] GitHub repository created and project pushed
-- [ ] Deployed on Render and added to the Capstone page
+- [x] Every SQL statement has a short comment above it, in your own words
+- [x] The top of this README filled in
+- [x] Your work pushed to GitHub, deployed on Render, and added to your Capstone page
